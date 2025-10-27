@@ -959,7 +959,7 @@ const allStandardCerts = [
       {
         id: '688f1daf0133dbe2a36b140b',
         title: 'Dialogue 1: PLACEHOLDER',
-        link: `${a1ChineseBase}/learn-essential-courtesies-at-the-office
+        link: `${a1ChineseBase}/learn-how-to-read-and-type-pinyin
 /text-1`,
         certSlug: Certification.A1Chinese
       }
