@@ -177,6 +177,7 @@
             "lecture-working-with-css-flexbox",
             "workshop-flexbox-photo-gallery",
             "lab-page-of-playing-cards",
+            "lab-pricing-plans-layout",
             "review-css-flexbox",
             "quiz-css-flexbox"
           ]
@@ -910,14 +911,26 @@
           "comingSoon": true,
           "blocks": []
         },
-        { "dashedName": "websockets", "comingSoon": true, "blocks": [] },
-        { "dashedName": "node-and-sql", "comingSoon": true, "blocks": [] },
+        {
+          "dashedName": "websockets",
+          "comingSoon": true,
+          "blocks": []
+        },
+        {
+          "dashedName": "node-and-sql",
+          "comingSoon": true,
+          "blocks": []
+        },
         {
           "dashedName": "security-and-privacy",
           "comingSoon": true,
           "blocks": []
         },
-        { "dashedName": "authentication", "comingSoon": true, "blocks": [] },
+        {
+          "dashedName": "authentication",
+          "comingSoon": true,
+          "blocks": []
+        },
         {
           "dashedName": "tooling-and-deployment",
           "comingSoon": true,
@@ -934,7 +947,11 @@
           "comingSoon": true,
           "blocks": []
         },
-        { "dashedName": "capstone-project", "comingSoon": true, "blocks": [] },
+        {
+          "dashedName": "capstone-project",
+          "comingSoon": true,
+          "blocks": []
+        },
         {
           "dashedName": "certified-full-stack-developer-exam",
           "comingSoon": true,
