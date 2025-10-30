@@ -54,8 +54,19 @@ export function isCertification(x: string): x is Certification {
 // "Current" certifications are the subset of standard certifications that are
 // live and not legacy.
 export const currentCertifications = [
+  Certification.FoundationalCSharp
+] as const;
+
+// "Legacy" certifications are another class of standard certifications. They're
+// still live and claimable, but some parts of the UI handle them differently.
+export const legacyCertifications = [
   Certification.RespWebDesign,
   Certification.JsAlgoDataStructNew,
+  Certification.LegacyFrontEnd,
+  Certification.JsAlgoDataStruct,
+  Certification.LegacyBackEnd,
+  Certification.LegacyDataVis,
+  Certification.LegacyInfoSecQa,
   Certification.FrontEndDevLibs,
   Certification.DataVis,
   Certification.RelationalDb,
@@ -65,18 +76,7 @@ export const currentCertifications = [
   Certification.DataAnalysisPy,
   Certification.InfoSec,
   Certification.MachineLearningPy,
-  Certification.CollegeAlgebraPy,
-  Certification.FoundationalCSharp
-] as const;
-
-// "Legacy" certifications are another class of standard certifications. They're
-// still live and claimable, but some parts of the UI handle them differently.
-export const legacyCertifications = [
-  Certification.LegacyFrontEnd,
-  Certification.JsAlgoDataStruct,
-  Certification.LegacyBackEnd,
-  Certification.LegacyDataVis,
-  Certification.LegacyInfoSecQa
+  Certification.CollegeAlgebraPy
 ] as const;
 
 // The Legacy Full Stack certification can only be claimed when specific
